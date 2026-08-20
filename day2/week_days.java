@@ -33,3 +33,7 @@ public class week_days {
                 dayName = "Invalid input! Please enter a number between 1 and 7.";
         }
 
+        System.out.println(dayName);
+        sc.close();
+    }
+}
