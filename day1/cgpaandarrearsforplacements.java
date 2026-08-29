@@ -15,6 +15,7 @@ public class cgpaandarrearsforplacements {
             }
         } else {
             System.out.println("You are not eligible for placements.");
+            sc.close();
         }
     }
 }

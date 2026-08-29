@@ -34,7 +34,7 @@ public class usernamepassword {
             }
             else {
                 System.out.println("try again");
-            }
+            }sc.close();
         }
     }
 

@@ -8,6 +8,7 @@ public class minutestohrs {
         int remainingMinutes = minutes % 60; 
         System.out.println(minutes + " minutes is equal to " + hours + " hours and " + remainingMinutes + " minutes.");
         
+        sc.close();
         
     }
 }

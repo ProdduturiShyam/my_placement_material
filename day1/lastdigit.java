@@ -6,5 +6,6 @@ public class lastdigit {
         int number = sc.nextInt();
         int lastDigit = number % 10;
         System.out.println("The last digit of " + number + " is: " + lastDigit);
+        sc.close();
     }
 }

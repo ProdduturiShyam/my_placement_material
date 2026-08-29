@@ -9,7 +9,7 @@ public class passorfail {
         } else {
             System.out.println("Fail");
         }
+        sc.close();
     }
-    
     
 }

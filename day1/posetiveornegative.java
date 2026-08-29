@@ -11,5 +11,6 @@ public class posetiveornegative {
         } else {
             System.out.println("The number which you have entered is zero.");
         }
+        sc.close();
     }   
 }
